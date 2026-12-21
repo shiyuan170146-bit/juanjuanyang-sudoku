@@ -13,9 +13,24 @@
 
 ## 在线体验
 
-<https://shiyuan170146-bit.github.io/juanjuanyang-sudoku/>
+**完整版（推荐）**：<https://shiyuanlab.cn/sudoku/>
 
-纯前端，打开即玩，不用登录。手机和桌面都有对应版式。
+支持账号注册登录、进度 MySQL 云端存档（按用户隔离，换设备可恢复）。手机和桌面都有对应版式。
+
+**免登录版（GitHub Pages）**：<https://shiyuan170146-bit.github.io/juanjuanyang-sudoku/>
+
+纯前端，打开即玩，不用登录，进度存在本地。手机和桌面都有对应版式。
+
+## 两个版本的关系
+
+一套源码，两个产物：
+
+| 版本 | 位置 | 说明 |
+|---|---|---|
+| 内联单文件版 | [`full/index.html`](full/index.html) | 与线上完整版一致：账号体系 + 云端存档 + 全部题库与逻辑 |
+| 外置拆分版 | `index.html` + `main.js` + `style.css` + `puzzles-data.js` | 供 GitHub Pages 与小红书小工具使用（容器 CSP 禁止内联脚本） |
+
+平台差异只在 `window.ENV` 一处判断，其余代码完全共用。后端（Node.js + MySQL 存档接口）见作者作品集与学涯拼图仓库。
 
 ## 和普通数独 App 不一样的地方
 
