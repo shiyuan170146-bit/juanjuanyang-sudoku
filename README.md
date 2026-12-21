@@ -1,5 +1,7 @@
 # 卷卷羊 · 数独学园
 
+> 别名：**数独教练 SudokuCoach** —— 简历与作品集中使用的产品名，同一个项目。
+
 ![题库校验](https://github.com/shiyuan170146-bit/juanjuanyang-sudoku/actions/workflows/ci.yml/badge.svg)
 
 一个会讲思路的数独小游戏。卡住的时候，它不会直接把答案丢给你，而是说清楚这一步为什么成立。
